@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Manahil Education Centre · Nairobi — Quran, CBC & IGCSE</title>
+<meta name="description" content="Manahil Education Centre, Shariff Tower, Mweni Road, Nairobi — Quran memorisation, Machad, Kindergarten, CBC (PP1–Grade 8) and British IGCSE (Pearson Edexcel), with day and boarding programmes.">
+<meta name="theme-color" content="#5a0f1b">
+<meta property="og:title" content="Manahil Education Centre · مركز المناهل التعليمي">
+<meta property="og:description" content="Quran, Machad, CBC and IGCSE under one roof — Shariff Tower, Mweni Road, Nairobi.">
+<meta property="og:image" content="crest.png">
+<link rel="icon" href="favicon.png">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Figtree:wght@400;500;600;700;800&family=Fraunces:opsz,wght@9..144,500;9..144,700&display=swap" rel="stylesheet">
+<style>
+:root{--mar:#6e1424;--mar2:#4a0d18;--mar3:#2c070e;--gold:#c9a227;--gold2:#e8cf7a;--ink:#24171a;--mut:#6f6159;--paper:#fbf7ef;--card:#fffdf8;--line:#e9dfcc;--green:#1f6b4a;--r:22px}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;font:17px/1.65 Figtree,Amiri,system-ui,sans-serif;color:var(--ink);background:var(--paper);overflow-x:hidden}
+[dir=rtl] body,[dir=rtl] body *{font-family:Amiri,Figtree,serif}
+[dir=rtl] body{font-size:19px;line-height:1.8}
+img{max-width:100%;display:block}a{color:inherit}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+h1,h2,h3{font-family:Fraunces,Amiri,Georgia,serif;line-height:1.15;margin:0;color:var(--mar2);letter-spacing:-.01em}
+[dir=rtl] h1,[dir=rtl] h2,[dir=rtl] h3{font-family:Amiri,serif;letter-spacing:0;line-height:1.35}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:13px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--gold)}
+[dir=rtl] .eyebrow{letter-spacing:0;font-size:17px}
+.eyebrow:before{content:"";width:28px;height:2px;background:currentColor}
+.sec{padding:96px 0;position:relative}
+.sec h2{font-size:clamp(32px,4.4vw,50px);margin:12px 0 14px}
+.lead{font-size:19px;color:var(--mut);max-width:680px}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:50px;padding:0 24px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid transparent;transition:transform .15s,box-shadow .15s,background .15s;cursor:pointer;font-size:16px}
+.btn:hover{transform:translateY(-2px)}
+.btn.gold{background:var(--gold);color:var(--mar3);box-shadow:0 10px 30px rgba(201,162,39,.35)}
+.btn.ghost{border-color:rgba(255,255,255,.45);color:#fff}
+.btn.mar{background:var(--mar);color:#fff}
+.btn.line{border-color:var(--mar);color:var(--mar)}
+.btn svg{width:20px;height:20px;flex:none}
+/* header */
+header{position:fixed;inset:0 0 auto;z-index:50;transition:background .25s,box-shadow .25s}
+header.solid{background:rgba(44,7,14,.94);backdrop-filter:blur(10px);box-shadow:0 6px 30px rgba(0,0,0,.25)}
+.nav{display:flex;align-items:center;gap:18px;height:84px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:#fff;margin-inline-end:auto}
+.brand img.c{width:60px;height:60px;border-radius:50%;background:#fffaf0;padding:2px;box-shadow:0 0 0 2px rgba(232,207,122,.7),0 6px 18px rgba(0,0,0,.35)}
+.brand .bt{display:flex;flex-direction:column;align-items:flex-start;gap:2px}
+.brand img.cal{height:34px;width:auto}
+.brand b{display:block;font-size:10.5px;letter-spacing:.2em;font-weight:800;color:rgba(255,255,255,.85);font-family:Figtree,sans-serif}
+.links{display:flex;gap:4px}
+.links a{color:rgba(255,255,255,.86);text-decoration:none;font-weight:600;font-size:15px;padding:8px 12px;border-radius:999px}
+.links a:hover{background:rgba(255,255,255,.1);color:#fff}
+.lang{background:none;border:1.5px solid rgba(232,207,122,.6);color:var(--gold2);border-radius:999px;padding:6px 14px;font:inherit;font-weight:700;cursor:pointer}
+.menu{display:none;background:none;border:0;color:#fff;width:44px;height:44px;cursor:pointer}
+/* hero */
+.hero{position:relative;min-height:100svh;display:grid;align-items:center;color:#fff;overflow:hidden;
+ background:radial-gradient(900px 500px at 85% 10%,rgba(201,162,39,.22),transparent 60%),radial-gradient(800px 600px at 0% 100%,rgba(110,20,36,.9),transparent 70%),linear-gradient(160deg,#5a0f1b 0%,#3a0a13 55%,#22050b 100%)}
+.pattern{position:absolute;inset:0;opacity:.13;pointer-events:none}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center;padding:130px 0 90px}
+.hero h1{color:#fff;font-size:clamp(40px,6.2vw,76px)}
+.hero h1 em{font-style:normal;color:var(--gold2)}
+.hcal{display:block;width:min(460px,90%);height:auto;margin:0 0 22px;filter:drop-shadow(0 6px 18px rgba(0,0,0,.35))}
+.hero h1{margin-bottom:10px}
+.hero .ar-name{font-family:Amiri,serif;font-size:clamp(26px,3vw,36px);color:var(--gold2);margin:6px 0 18px}
+.hero p{font-size:19px;color:rgba(255,255,255,.82);max-width:560px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.seal{position:relative;justify-self:center;width:min(360px,74vw);aspect-ratio:1;display:grid;place-items:center}
+.seal:before{content:"";position:absolute;inset:0;border-radius:50%;border:1.5px solid rgba(232,207,122,.35);animation:spin 80s linear infinite;background:conic-gradient(from 0deg,transparent 0 20deg,rgba(232,207,122,.25) 20deg 22deg,transparent 22deg 40deg);mask:radial-gradient(circle,transparent 63%,#000 64%)}
+.seal:after{content:"";position:absolute;inset:9%;border-radius:50%;border:1px dashed rgba(232,207,122,.35)}
+.seal .in{width:68%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fffaf0,#f3e7cc);display:grid;place-items:center;box-shadow:0 30px 80px rgba(0,0,0,.45),inset 0 0 0 6px rgba(201,162,39,.35)}
+.seal .in img{width:92%;filter:drop-shadow(0 6px 14px rgba(0,0,0,.25))}
+.sealcal{position:absolute;bottom:-4%;width:72%;filter:drop-shadow(0 4px 12px rgba(0,0,0,.6))}
+@keyframes spin{to{transform:rotate(360deg)}}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:30px}
+.chips span{border:1px solid rgba(232,207,122,.35);color:rgba(255,255,255,.85);border-radius:999px;padding:6px 14px;font-size:14px;background:rgba(255,255,255,.04)}
+.scroll{position:absolute;bottom:22px;left:50%;transform:translateX(-50%);color:rgba(255,255,255,.5);font-size:13px;letter-spacing:.2em}
+/* verse band */
+.verse{background:var(--mar3);color:var(--gold2);text-align:center;padding:34px 20px;border-block:1px solid rgba(201,162,39,.3)}
+.verse .a{font-family:Amiri,serif;font-size:clamp(26px,3.4vw,38px);line-height:1.7;display:flex;align-items:center;justify-content:center;gap:.45em;direction:ltr}
+.verse .br{font-family:"Amiri",serif;font-weight:400;font-size:1.45em;line-height:1;color:var(--gold);transform:translateY(-.06em)}
+.verse .t{color:rgba(255,255,255,.7);font-size:15px;margin-top:4px}
+/* about */
+.about{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.pillars{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.pill{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px}
+.pill i{display:grid;place-items:center;width:46px;height:46px;border-radius:14px;background:#f6ecd5;color:var(--mar);margin-bottom:12px}
+.pill i svg{width:24px;height:24px}
+.pill h3{font-size:20px;margin-bottom:4px}.pill p{margin:0;color:var(--mut);font-size:15px}
+/* programmes */
+.progs{background:#f4ecdc}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:40px}
+.pcard{position:relative;background:var(--card);border-radius:var(--r);padding:28px;border:1px solid var(--line);overflow:hidden;transition:transform .2s,box-shadow .2s}
+.pcard:hover{transform:translateY(-4px);box-shadow:0 20px 50px rgba(74,13,24,.12)}
+.pcard .num{position:absolute;inset-inline-end:20px;top:14px;font-family:Fraunces,serif;font-size:54px;color:#f1e6cc;font-weight:700}
+.pcard h3{font-size:24px;margin:8px 0 6px;position:relative}
+.pcard .ar{font-family:Amiri,serif;color:var(--gold);font-size:20px}
+.pcard p{color:var(--mut);margin:0;position:relative}
+.pcard.feat{background:linear-gradient(155deg,#6e1424,#3a0a13);color:#fff;border:0}
+.pcard.feat h3{color:#fff}.pcard.feat p{color:rgba(255,255,255,.78)}.pcard.feat .num{color:rgba(255,255,255,.08)}
+/* academics */
+.acad{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:40px}
+.track{border-radius:28px;padding:36px;background:var(--card);border:1px solid var(--line)}
+.track .tag{display:inline-block;background:#f6ecd5;color:var(--mar);font-weight:800;font-size:13px;border-radius:999px;padding:4px 12px;letter-spacing:.06em}
+.track h3{font-size:30px;margin:14px 0 8px}
+.levels{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0;padding:0;list-style:none}
+.levels li{border:1.5px solid var(--line);border-radius:12px;padding:8px 14px;font-weight:700;color:var(--mar2);background:#fff}
+.track.igcse{background:linear-gradient(160deg,#fffdf8,#f7efdc)}
+/* quran */
+.quran{background:linear-gradient(170deg,#3a0a13,#22050b);color:#fff;overflow:hidden}
+.quran h2{color:#fff}.quran .lead{color:rgba(255,255,255,.75)}
+.qgrid{display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:start;margin-top:34px}
+.steps{display:grid;gap:14px}
+.step{display:grid;grid-template-columns:52px 1fr;gap:16px;align-items:start;background:rgba(255,255,255,.05);border:1px solid rgba(232,207,122,.18);border-radius:18px;padding:18px}
+.step b.n{width:52px;height:52px;border-radius:14px;display:grid;place-items:center;background:var(--gold);color:var(--mar3);font-family:Fraunces,serif;font-size:22px}
+.step h3{color:var(--gold2);font-size:20px;margin:2px 0 4px}.step p{margin:0;color:rgba(255,255,255,.75);font-size:15.5px}
+.halaqat{background:rgba(255,255,255,.04);border:1px solid rgba(232,207,122,.25);border-radius:26px;padding:28px}
+.halaqat h3{color:#fff;font-size:22px;margin-bottom:14px}
+.hq{display:flex;align-items:center;gap:14px;padding:14px 0;border-top:1px solid rgba(255,255,255,.08)}
+.hq:first-of-type{border-top:0}
+.hq i{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;border:1.5px solid var(--gold);color:var(--gold2);font-style:normal;font-family:Amiri,serif;font-size:20px;flex:none}
+.hq b{display:block}.hq span{font-family:Amiri,serif;color:var(--gold2);font-size:18px}
+.hnote{font-size:14px;color:rgba(255,255,255,.6);margin:14px 0 0}
+/* boarding */
+.board{display:grid;grid-template-columns:.9fr 1.1fr;gap:50px;align-items:center}
+.dorms{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.dorm{border-radius:22px;padding:24px 18px;text-align:center;color:#fff;min-height:190px;display:flex;flex-direction:column;justify-content:flex-end;position:relative;overflow:hidden}
+.dorm:before{content:"";position:absolute;inset:0;opacity:.18;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40' viewBox='0 0 40 40'%3E%3Cpath d='M20 0l5.9 14.1L40 20l-14.1 5.9L20 40l-5.9-14.1L0 20l14.1-5.9z' fill='%23fff'/%3E%3C/svg%3E")}
+.dorm.d1{background:linear-gradient(160deg,#6e1424,#3a0a13)}.dorm.d2{background:linear-gradient(160deg,#1f6b4a,#0f3d2a)}.dorm.d3{background:linear-gradient(160deg,#8a6a12,#4d3a05)}
+.dorm small{opacity:.75;font-weight:700;letter-spacing:.12em;font-size:12px;position:relative}
+.dorm b{font-family:Amiri,serif;font-size:30px;position:relative;line-height:1.3}
+.dorm span{position:relative;font-weight:700}
+.modes{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.modes span{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:7px 14px;font-weight:600;font-size:15px}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:22px}
+.fact{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px}
+.fact h3{font-size:18px;margin-bottom:6px}.fact p{margin:0;color:var(--mut);font-size:15px}
+/* admissions */
+.adm{background:#f4ecdc}
+.flow{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:40px;counter-reset:s}
+.fl{background:var(--card);border-radius:var(--r);padding:26px;border:1px solid var(--line);position:relative}
+.fl:before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--mar);color:#fff;font-weight:800;margin-bottom:14px}
+.fl h3{font-size:20px;margin-bottom:6px}.fl p{margin:0;color:var(--mut);font-size:15px}
+/* leadership */
+.lead-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:36px}
+.person{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px;text-align:center}
+.person .av{width:64px;height:64px;border-radius:50%;margin:0 auto 12px;display:grid;place-items:center;background:linear-gradient(150deg,#6e1424,#3a0a13);color:var(--gold2);font-family:Fraunces,serif;font-size:24px;font-weight:700}
+.person b{display:block;font-size:16.5px;color:var(--mar2)}.person span{color:var(--mut);font-size:14px}
+/* contact */
+.contact{background:linear-gradient(160deg,#5a0f1b,#22050b);color:#fff}
+.contact h2{color:#fff}.contact .lead{color:rgba(255,255,255,.75)}
+.cgrid{display:grid;grid-template-columns:1fr 1fr;gap:30px;margin-top:34px}
+.cbox{background:rgba(255,255,255,.06);border:1px solid rgba(232,207,122,.25);border-radius:26px;padding:30px}
+.crow{display:flex;gap:14px;align-items:flex-start;padding:14px 0;border-top:1px solid rgba(255,255,255,.08)}
+.crow:first-child{border-top:0}
+.crow i{width:44px;height:44px;border-radius:12px;background:rgba(232,207,122,.15);color:var(--gold2);display:grid;place-items:center;flex:none}
+.crow i svg{width:22px;height:22px}
+.crow small{display:block;color:rgba(255,255,255,.6);font-size:13px;letter-spacing:.08em;text-transform:uppercase}
+[dir=rtl] .crow small{letter-spacing:0;font-size:15px}
+.crow a,.crow b{color:#fff;text-decoration:none;font-weight:700;font-size:18px}
+.map{border-radius:26px;overflow:hidden;min-height:360px;border:1px solid rgba(232,207,122,.25);background:#2c070e}
+.map{position:relative}.map iframe{position:relative;z-index:1;width:100%;height:100%;min-height:360px;border:0;filter:grayscale(.2) contrast(1.05)}
+.mapfb{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;text-align:center;color:#fff;text-decoration:none;padding:20px;background:radial-gradient(circle at 50% 40%,rgba(201,162,39,.18),transparent 60%)}
+.mapfb svg{width:54px;height:54px;color:var(--gold2)}.mapfb b{font-size:18px;letter-spacing:.06em}.mapfb span{color:rgba(255,255,255,.7)}.mapfb em{font-style:normal;margin-top:8px;color:var(--gold2);font-weight:700;border-bottom:1px solid currentColor}
+footer{background:var(--mar3);color:rgba(255,255,255,.65);padding:40px 0;font-size:14px}
+.fgrid{display:flex;flex-wrap:wrap;gap:20px;align-items:center;justify-content:space-between}
+.fgrid img{height:46px;width:auto}
+.wa{position:fixed;inset-inline-end:20px;bottom:20px;z-index:60;width:60px;height:60px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 12px 30px rgba(0,0,0,.25);color:#fff}
+.wa svg{width:32px;height:32px}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
+.reveal.on{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none}.seal:before{animation:none}html{scroll-behavior:auto}}
+/* responsive */
+@media(max-width:1000px){
+ .links{display:none;position:absolute;top:76px;inset-inline:0;flex-direction:column;background:rgba(44,7,14,.98);padding:12px 20px 20px}
+ .links.open{display:flex}.links a{padding:12px}
+ .menu{display:grid;place-items:center}
+ .hero .wrap{grid-template-columns:1fr;text-align:center;padding-top:110px}
+ .hero p{margin-inline:auto}.hcal{margin-inline:auto}.cta,.chips{justify-content:center}
+ .seal{width:min(300px,70vw);grid-row:1}
+ .about,.qgrid,.board,.cgrid,.acad{grid-template-columns:1fr}
+ .grid3{grid-template-columns:1fr 1fr}.flow,.lead-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:620px){
+ .sec{padding:70px 0}
+ .grid3,.flow,.pillars,.facts{grid-template-columns:1fr}
+ .lead-grid{grid-template-columns:1fr 1fr}
+ .dorms{grid-template-columns:1fr 1fr 1fr;gap:8px}.dorm{min-height:150px;padding:16px 8px}.dorm b{font-size:22px}
+ .brand img.c{width:48px;height:48px}.brand img.cal{height:26px}.brand b{font-size:8.5px;letter-spacing:.14em}
+ .track{padding:26px}
+ .scroll{display:none}
+}
+</style>
+</head>
+<body>
+<header id="hdr"><div class="wrap nav">
+ <a class="brand" href="#top" aria-label="Manahil Education Centre"><img class="c" src="crest.png" alt="Manahil Education Centre crest"><span class="bt"><img class="cal" src="calli-gold.png" alt="مركز المناهل التعليمي"><b>MANAHIL EDUCATION CENTRE</b></span></a>
+ <nav class="links" id="links">
+  <a href="#about" data-t="nAbout">About</a><a href="#programmes" data-t="nProg">Programmes</a><a href="#academics" data-t="nAcad">Academics</a><a href="#quran" data-t="nQuran">Quran</a><a href="#boarding" data-t="nBoard">Boarding</a><a href="#admissions" data-t="nAdm">Admissions</a><a href="#contact" data-t="nContact">Contact</a>
+ </nav>
+ <button class="lang" id="lang" type="button">العربية</button>
+ <button class="menu" id="menu" aria-label="Menu"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+</div></header>
+
+<section class="hero" id="top">
+ <svg class="pattern" width="100%" height="100%"><defs><pattern id="p" width="96" height="96" patternUnits="userSpaceOnUse"><g fill="none" stroke="#e8cf7a" stroke-width="1.1"><path d="M48 6l12 30 30 12-30 12-12 30-12-30-30-12 30-12z"/><path d="M48 22l7 19 19 7-19 7-7 19-7-19-19-7 19-7z"/><circle cx="48" cy="48" r="5"/><path d="M0 0l12 12M96 0L84 12M0 96l12-12M96 96L84 84"/></g></pattern></defs><rect width="100%" height="100%" fill="url(#p)"/></svg>
+ <div class="wrap">
+  <div class="reveal">
+   <img class="hcal" src="calli-gold.png" alt="مركز المناهل التعليمي">
+   <span class="eyebrow" data-t="hEye">Shariff Tower · Nairobi</span>
+   <h1 data-t="hTitle" data-html>Where the <em>Qur'an</em> and a world-class education meet</h1>
+   <p data-t="hText">Manahil Education Centre brings Quran memorisation, Islamic studies, Kenya's CBC and the British IGCSE together under one roof — with day, weekly and full boarding options for every family.</p>
+   <div class="cta">
+    <a class="btn gold" href="#admissions"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg><span data-t="hCta1">Enrol your child</span></a>
+    <a class="btn ghost" href="#programmes"><span data-t="hCta2">Explore programmes</span></a>
+   </div>
+   <div class="chips"><span data-t="c1">Quran Hifdh</span><span data-t="c2">Machad</span><span data-t="c3">CBC PP1 – Grade 8</span><span data-t="c4">IGCSE · Pearson Edexcel</span><span data-t="c5">Boarding</span></div>
+  </div>
+  <div class="seal reveal"><div class="in"><img src="crest.png" alt="Manahil Education Centre crest"></div></div>
+ </div>
+ <div class="scroll">SCROLL</div>
+</section>
+
+<div class="verse"><div class="a"><span class="br" aria-hidden="true">{</span><span dir="rtl" lang="ar">وَقُل رَّبِّ زِدْنِي عِلْمًا</span><span class="br" aria-hidden="true">}</span></div><div class="t" data-t="verseT">"And say: My Lord, increase me in knowledge." — Ṭā-Hā 20:114</div></div>
+
+<section class="sec" id="about"><div class="wrap about">
+ <div class="reveal">
+  <span class="eyebrow" data-t="aEye">About Manahil</span>
+  <h2 data-t="aTitle">Springs of knowledge for the whole family</h2>
+  <p class="lead" data-t="aText">“Al-Manāhil” means <i>the springs</i>. From Shariff Tower on Mweni Road, the centre serves children, young people and women — from their first letters to completing the Qur'an and sitting international exams.</p>
+  <p data-t="aText2" style="color:var(--mut)">Every learner is followed closely: daily lesson records, monthly juz tests, conduct, and regular reports shared with parents on WhatsApp.</p>
+ </div>
+ <div class="pillars reveal">
+  <div class="pill"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 5a2 2 0 012-2h6v18H4a2 2 0 01-2-2zM22 5a2 2 0 00-2-2h-6v18h6a2 2 0 002-2z"/></svg></i><h3 data-t="p1h">Qur'an first</h3><p data-t="p1">Hifdh in halaqat on the Madina mushaf, with tajweed and steady revision.</p></div>
+  <div class="pill"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg></i><h3 data-t="p2h">Strong academics</h3><p data-t="p2">CBC from PP1 to Grade 8 and the British IGCSE (Pearson Edexcel).</p></div>
+  <div class="pill"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-4.5-7-11a7 7 0 0114 0c0 6.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></i><h3 data-t="p3h">Adab & character</h3><p data-t="p3">Good manners, discipline and Islamic values in every part of the day.</p></div>
+  <div class="pill"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V8l7-5 7 5v13M9 21v-6h6v6"/></svg></i><h3 data-t="p4h">A home away from home</h3><p data-t="p4">Day, weekly and full boarding, three meals a day and transport routes.</p></div>
+ </div>
+</div></section>
+
+<section class="sec progs" id="programmes"><div class="wrap">
+ <div class="reveal"><span class="eyebrow" data-t="prEye">Our sections</span><h2 data-t="prTitle">Six sections, one family</h2><p class="lead" data-t="prText">Choose the path that fits your child — many students combine Qur'an with CBC or IGCSE.</p></div>
+ <div class="grid3">
+  <div class="pcard feat reveal"><span class="num">01</span><div class="ar">قسم القرآن الكريم</div><h3 data-t="s1h">Quran Section</h3><p data-t="s1">Full-time memorisation in halaqat, with daily lessons, connection and revision, and monthly juz tests.</p></div>
+  <div class="pcard reveal"><span class="num">02</span><div class="ar">المعهد</div><h3 data-t="s2h">Machad</h3><p data-t="s2">Arabic language and Islamic studies for students who want to go deeper in the deen.</p></div>
+  <div class="pcard reveal"><span class="num">03</span><div class="ar">الروضة</div><h3 data-t="s3h">Kindergarten</h3><p data-t="s3">A warm, playful start for little ones with early Qur'an, Arabic letters and duas.</p></div>
+  <div class="pcard reveal"><span class="num">04</span><div class="ar">القراءة والكتابة</div><h3 data-t="s4h">Reading & Writing</h3><p data-t="s4">Strong foundations in reading the Qur'an correctly and writing Arabic with confidence.</p></div>
+  <div class="pcard reveal"><span class="num">05</span><div class="ar">القسم النسائي</div><h3 data-t="s5h">Women Section</h3><p data-t="s5">Dedicated classes for sisters in Qur'an, tajweed and Islamic studies.</p></div>
+  <div class="pcard reveal"><span class="num">06</span><div class="ar">القسم الأكاديمي</div><h3 data-t="s6h">Secular Section</h3><p data-t="s6">Kenya's CBC (PP1–Grade 8) and the British IGCSE (Year 7–11) alongside Islamic studies.</p></div>
+ </div>
+</div></section>
+
+<section class="sec" id="academics"><div class="wrap">
+ <div class="reveal"><span class="eyebrow" data-t="acEye">Academics</span><h2 data-t="acTitle">Two recognised curricula</h2><p class="lead" data-t="acText">Our Secular Section, led by the Head Teacher, prepares students for national and international pathways.</p></div>
+ <div class="acad">
+  <div class="track reveal"><span class="tag">CBC</span><h3 data-t="cbcH">Competency Based Curriculum</h3><p style="color:var(--mut)" data-t="cbcT">Kenya's national curriculum, from Pre-Primary through Junior School.</p>
+   <ul class="levels"><li>PP1 – PP2</li><li data-t="g13">Grade 1 – 3</li><li data-t="g46">Grade 4 – 6</li><li data-t="g78">Grade 7 – 8</li></ul></div>
+  <div class="track igcse reveal"><span class="tag">BRITISH · PEARSON EDEXCEL</span><h3 data-t="igH">International GCSE</h3><p style="color:var(--mut)" data-t="igT">The British secondary programme following the Pearson Edexcel International GCSE.</p>
+   <ul class="levels"><li data-t="y79">Year 7 – 9</li><li data-t="y1011">Year 10 – 11 · IGCSE</li></ul></div>
+ </div>
+</div></section>
+
+<section class="sec quran" id="quran">
+ <svg class="pattern" width="100%" height="100%" style="opacity:.06"><rect width="100%" height="100%" fill="url(#p)"/></svg>
+ <div class="wrap" style="position:relative">
+ <div class="reveal"><span class="eyebrow" data-t="qEye">Quran Section</span><h2 data-t="qTitle">A clear path to completing the Qur'an</h2><p class="lead" data-t="qText">Each student follows a personal syllabus on the Madina mushaf — forward from Al-Baqarah or backward from An-Nās — supervised by the Mushrif al-Halaqāt.</p></div>
+ <div class="qgrid">
+  <div class="steps">
+   <div class="step reveal"><b class="n">1</b><div><h3 data-t="q1h">New lesson · الدرس</h3><p data-t="q1">A set daily portion is recited to the teacher and recorded.</p></div></div>
+   <div class="step reveal"><b class="n">2</b><div><h3 data-t="q2h">Connection · الربط</h3><p data-t="q2">The juz so far is connected up to the new lesson every day.</p></div></div>
+   <div class="step reveal"><b class="n">3</b><div><h3 data-t="q3h">Revision · المراجعة</h3><p data-t="q3">Completed ajzā' are revised in a steady cycle so nothing is forgotten.</p></div></div>
+   <div class="step reveal"><b class="n">4</b><div><h3 data-t="q4h">Juz tests · اختبار الجزء</h3><p data-t="q4">A new juz starts only after the student passes a test on the last one.</p></div></div>
+   <div class="step reveal"><b class="n">5</b><div><h3 data-t="q5h">Reports to parents</h3><p data-t="q5">Weekly and monthly progress reports reach parents directly on WhatsApp.</p></div></div>
+  </div>
+  <div class="halaqat reveal"><h3 data-t="hqT">Our halaqāt</h3>
+   <div class="hq"><i>أ</i><div><b>Halaqat Abubakar Siddiq</b><span>حلقة أبي بكر الصديق رضي الله عنه</span></div></div>
+   <div class="hq"><i>ع</i><div><b>Halaqat Cumar bin Khattab</b><span>حلقة عمر بن الخطاب رضي الله عنه</span></div></div>
+   <div class="hq"><i>ع</i><div><b>Halaqat Uthman bin Affan</b><span>حلقة عثمان بن عفان رضي الله عنه</span></div></div>
+   <div class="hq"><i>ح</i><div><b>Halaqat Hafidhat</b><span>حلقة الحافظات</span></div></div>
+  </div>
+ </div>
+</div></section>
+
+<section class="sec" id="boarding"><div class="wrap board">
+ <div class="reveal">
+  <span class="eyebrow" data-t="bEye">Boarding & student life</span>
+  <h2 data-t="bTitle">Learning that continues after the bell</h2>
+  <p class="lead" data-t="bText">Boarders live in supervised dormitories under the Boarding Supervisor, with a routine built around prayer, Qur'an and study.</p>
+  <div class="modes"><span data-t="m1">Normal Day</span><span data-t="m2">Day Boarding</span><span data-t="m3">Weekly Boarding</span><span data-t="m4">Full Boarding</span><span data-t="m5">Part Time</span></div>
+  <div class="facts">
+   <div class="fact"><h3 data-t="f1h">Three meals daily</h3><p data-t="f1">Breakfast, lunch and supper prepared at the centre.</p></div>
+   <div class="fact"><h3 data-t="f2h">Transport</h3><p data-t="f2">Routes serving Parklands, Pangani, Alhidaya, California and the Juja area.</p></div>
+  </div>
+ </div>
+ <div class="dorms reveal">
+  <div class="dorm d1"><small>DORM A</small><b>مكة</b><span>Makkah</span></div>
+  <div class="dorm d2"><small>DORM B</small><b>المدينة</b><span>Madina</span></div>
+  <div class="dorm d3"><small>DORM C</small><b>القدس</b><span>Quds</span></div>
+ </div>
+</div></section>
+
+<section class="sec adm" id="admissions"><div class="wrap">
+ <div class="reveal"><span class="eyebrow" data-t="adEye">Admissions</span><h2 data-t="adTitle">Joining Manahil is simple</h2><p class="lead" data-t="adText">Admissions are open for all sections. Fees are paid monthly by M-Pesa or cash — call or message us for the current fee structure.</p></div>
+ <div class="flow">
+  <div class="fl reveal"><h3 data-t="a1h">Get in touch</h3><p data-t="a1">Call or WhatsApp the office, or visit us at Shariff Tower.</p></div>
+  <div class="fl reveal"><h3 data-t="a2h">Assessment</h3><p data-t="a2">We check your child's Qur'an and academic level to place them well.</p></div>
+  <div class="fl reveal"><h3 data-t="a3h">Choose a programme</h3><p data-t="a3">Pick the section and day or boarding option that suits your family.</p></div>
+  <div class="fl reveal"><h3 data-t="a4h">Register & begin</h3><p data-t="a4">Complete the forms, receive the admission number and start.</p></div>
+ </div>
+ <div class="cta reveal" style="margin-top:30px"><a class="btn mar" href="https://wa.me/254740704676?text=Assalamu%20alaikum%2C%20I%20would%20like%20to%20enquire%20about%20admission%20at%20Manahil%20Education%20Centre." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1112 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 01-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 00-.7.3 3 3 0 00-.9 2.2 5.2 5.2 0 001.1 2.7 11.8 11.8 0 004.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 001.8-1.3 2.2 2.2 0 00.2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg><span data-t="adWa">Enquire on WhatsApp</span></a><a class="btn line" href="tel:+254740704676"><span data-t="adCall">Call 0740 704 676</span></a></div>
+</div></section>
+
+<section class="sec" id="leadership"><div class="wrap">
+ <div class="reveal"><span class="eyebrow" data-t="lEye">Leadership</span><h2 data-t="lTitle">The people behind Manahil</h2></div>
+ <div class="lead-grid">
+  <div class="person reveal"><div class="av">IF</div><b>Sh. Inshar Ahmed Farah</b><span data-t="r1">Board</span></div>
+  <div class="person reveal"><div class="av">AI</div><b>Abdiaziz Inshar Ahmed</b><span data-t="r2">CEO · Director</span></div>
+  <div class="person reveal"><div class="av">AI</div><b>Abdiqani Inshar Ahmed</b><span data-t="r3">Director</span></div>
+  <div class="person reveal"><div class="av">AK</div><b>Abdullahi Khalif Noor</b><span data-t="r4">Centre Manager</span></div>
+ </div>
+</div></section>
+
+<section class="sec contact" id="contact"><div class="wrap">
+ <div class="reveal"><span class="eyebrow" data-t="ctEye">Visit us</span><h2 data-t="ctTitle">We'd love to welcome you</h2><p class="lead" data-t="ctText">Come and see the centre, meet our teachers and ask anything about our programmes.</p></div>
+ <div class="cgrid">
+  <div class="cbox reveal">
+   <div class="crow"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-4.5-7-11a7 7 0 0114 0c0 6.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></i><div><small data-t="ctAddr">Address</small><b data-t="addr">Shariff Tower, Mweni Road, Nairobi</b><br><a href="https://www.google.com/maps/search/?api=1&amp;query=MANAHIL%20EDUCATION%20CENTER&amp;query_place_id=ChIJeXv1SgAXLxgRqP9yaNUNNEc" target="_blank" rel="noopener" style="font-size:15px;font-weight:600;color:var(--gold2)" dir="ltr">Plus code: PRHQ+QR5</a></div></div>
+   <div class="crow"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></i><div><small data-t="ctHours">Opening hours</small><b data-t="hours">Every day · 6:30 AM – 7:00 PM</b></div></div>
+   <div class="crow"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3.1 19.5 19.5 0 01-6-6A19.8 19.8 0 012.1 4.2 2 2 0 014.1 2h3a2 2 0 012 1.7c.1.9.4 1.8.7 2.7a2 2 0 01-.5 2.1L8 9.8a16 16 0 006 6l1.3-1.3a2 2 0 012.1-.5c.9.3 1.8.6 2.7.7a2 2 0 011.7 2z"/></svg></i><div><small data-t="ctPhone">Phone</small><a href="tel:+254740704676" dir="ltr">0740 704 676</a><br><a href="tel:+254794596864" dir="ltr">0794 596 864</a></div></div>
+   <div class="crow"><i><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1112 20.2z"/></svg></i><div><small>WhatsApp</small><a href="https://wa.me/254740704676" target="_blank" rel="noopener" dir="ltr">+254 740 704 676</a></div></div>
+   <div class="cta"><a class="btn gold" href="https://www.google.com/maps/dir/?api=1&amp;destination=-1.2706083,36.8396071&amp;destination_place_id=ChIJeXv1SgAXLxgRqP9yaNUNNEc" target="_blank" rel="noopener"><span data-t="ctDir">Get directions</span></a></div>
+  </div>
+  <div class="map reveal"><a class="mapfb" href="https://www.google.com/maps/search/?api=1&amp;query=MANAHIL%20EDUCATION%20CENTER&amp;query_place_id=ChIJeXv1SgAXLxgRqP9yaNUNNEc" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-4.5-7-11a7 7 0 0114 0c0 6.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><b>MANAHIL EDUCATION CENTER</b><span>Mweni Rd · PRHQ+QR5, Nairobi</span><em data-t="openMap">Open in Google Maps</em></a><iframe title="Map — Manahil Education Centre, Mweni Road, Nairobi" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=-1.2706083,36.8396071&amp;z=17&amp;output=embed"></iframe></div>
+ </div>
+</div></section>
+
+<footer><div class="wrap fgrid">
+ <div style="display:flex;align-items:center;gap:14px"><img src="crest.png" alt="" style="height:64px;width:64px;border-radius:50%;background:#fffaf0;padding:2px"><img src="calli-gold.png" alt="مركز المناهل التعليمي" style="height:50px;width:auto"></div>
+ <div>© <span id="yr"></span> MANAHIL EDUCATION CENTRE · <span data-t="fAddr">Shariff Tower, Mweni Road, Nairobi</span></div>
+</div></footer>
+
+<a class="wa" href="https://wa.me/254740704676" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1112 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 01-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 00-.7.3 3 3 0 00-.9 2.2 5.2 5.2 0 001.1 2.7 11.8 11.8 0 004.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 001.8-1.3 2.2 2.2 0 00.2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg></a>
+
+<script>
+const AR={nAbout:"من نحن",nProg:"الأقسام",nAcad:"الأكاديمي",nQuran:"القرآن",nBoard:"السكن",nAdm:"التسجيل",nContact:"تواصل معنا",
+hEye:"برج شريف · نيروبي",hTitle:"حيث يلتقي <em>القرآن الكريم</em> بالتعليم المتميّز",hText:"يجمع مركز المناهل التعليمي بين تحفيظ القرآن الكريم والعلوم الشرعية والمنهج الكيني CBC والمنهج البريطاني IGCSE تحت سقف واحد، مع خيارات الدوام اليومي والسكن الأسبوعي والكامل لكل أسرة.",
+hCta1:"سجّل ابنك الآن",hCta2:"تعرّف على الأقسام",c1:"تحفيظ القرآن",c2:"المعهد",c3:"CBC من الروضة حتى الصف الثامن",c4:"IGCSE · بيرسون إدكسل",c5:"السكن الداخلي",
+verseT:"سورة طه: ١١٤",aEye:"عن المناهل",aTitle:"ينابيع العلم للأسرة كلها",aText:"«المناهل» تعني الينابيع. ومن برج شريف على طريق موييني يخدم المركز الأطفال والشباب والنساء — من أول الحروف إلى ختم القرآن الكريم والاختبارات الدولية.",aText2:"نتابع كل طالب عن قرب: سجل يومي للدروس، واختبارات شهرية للأجزاء، ومتابعة للسلوك، وتقارير منتظمة تصل إلى أولياء الأمور عبر واتساب.",
+p1h:"القرآن أولًا",p1:"حفظ في حلقات على مصحف المدينة مع التجويد والمراجعة المستمرة.",p2h:"تعليم أكاديمي قوي",p2:"منهج CBC من الروضة حتى الصف الثامن، والمنهج البريطاني IGCSE (بيرسون إدكسل).",p3h:"الأدب والأخلاق",p3:"حسن الخلق والانضباط والقيم الإسلامية في كل جزء من اليوم.",p4h:"بيت ثانٍ للطالب",p4:"دوام يومي وسكن أسبوعي وكامل، وثلاث وجبات يوميًا، وخطوط مواصلات.",
+prEye:"أقسامنا",prTitle:"ستة أقسام وأسرة واحدة",prText:"اختر المسار المناسب لابنك — وكثير من طلابنا يجمعون بين القرآن ومنهج CBC أو IGCSE.",
+s1h:"قسم القرآن الكريم",s1:"حفظ متفرغ في الحلقات مع الدرس والربط والمراجعة يوميًا، واختبار شهري للأجزاء.",s2h:"المعهد",s2:"اللغة العربية والعلوم الشرعية لمن أراد التعمق في العلم الشرعي.",s3h:"الروضة",s3:"بداية دافئة ممتعة للصغار مع القرآن والحروف العربية والأذكار.",s4h:"القراءة والكتابة",s4:"أساس متين لقراءة القرآن قراءة صحيحة وكتابة العربية بثقة.",s5h:"القسم النسائي",s5:"دروس خاصة بالأخوات في القرآن والتجويد والعلوم الشرعية.",s6h:"القسم الأكاديمي",s6:"المنهج الكيني CBC (من الروضة حتى الصف الثامن) والمنهج البريطاني IGCSE (من السنة ٧ إلى ١١) مع العلوم الشرعية.",
+acEye:"الأكاديمي",acTitle:"منهجان معتمدان",acText:"يُعدّ القسم الأكاديمي بإشراف مدير المدرسة الطلابَ للمسارات الوطنية والدولية.",cbcH:"المنهج القائم على الكفاءات",cbcT:"المنهج الوطني الكيني من مرحلة ما قبل الابتدائي حتى المرحلة المتوسطة.",g13:"الصف ١ – ٣",g46:"الصف ٤ – ٦",g78:"الصف ٧ – ٨",igH:"الشهادة الدولية IGCSE",igT:"البرنامج الثانوي البريطاني وفق منهج بيرسون إدكسل الدولي.",y79:"السنة ٧ – ٩",y1011:"السنة ١٠ – ١١ · IGCSE",
+qEye:"قسم القرآن الكريم",qTitle:"طريق واضح لختم القرآن الكريم",qText:"لكل طالب منهج خاص على مصحف المدينة — تنازليًا من البقرة أو تصاعديًا من الناس — بإشراف مشرف الحلقات.",
+q1h:"الدرس الجديد",q1:"مقدار يومي محدد يُسمَّع على المعلم ويُسجَّل.",q2h:"الربط",q2:"يُربط ما حُفظ من الجزء حتى الدرس الجديد كل يوم.",q3h:"المراجعة",q3:"تُراجع الأجزاء المحفوظة في دورة منتظمة حتى لا يُنسى شيء.",q4h:"اختبار الجزء",q4:"لا يبدأ الطالب جزءًا جديدًا حتى ينجح في اختبار الجزء السابق.",q5h:"تقارير أولياء الأمور",q5:"تصل تقارير التقدم الأسبوعية والشهرية إلى أولياء الأمور مباشرة عبر واتساب.",hqT:"حلقاتنا",hqN:"حلقات البنين والبنات منفصلة.",
+bEye:"السكن والحياة الطلابية",bTitle:"تعلّم يستمر بعد انتهاء الدوام",bText:"يقيم طلاب السكن في مهاجع خاضعة للإشراف بإدارة مشرف السكن، ضمن برنامج يومي قائم على الصلاة والقرآن والمذاكرة.",m1:"دوام عادي",m2:"دوام نهاري ممتد",m3:"سكن أسبوعي",m4:"سكن كامل",m5:"دوام جزئي",f1h:"ثلاث وجبات يوميًا",f1:"الفطور والغداء والعشاء تُعدّ في المركز.",f2h:"المواصلات",f2:"خطوط تخدم بارك لاندز وبنغاني والهداية وكاليفورنيا ومنطقة جوجا.",
+adEye:"التسجيل",adTitle:"الالتحاق بالمناهل سهل",adText:"التسجيل مفتوح لجميع الأقسام. تُدفع الرسوم شهريًا عبر إم-بيسا أو نقدًا — اتصل بنا أو راسلنا لمعرفة الرسوم الحالية.",a1h:"تواصل معنا",a1:"اتصل أو راسلنا عبر واتساب، أو زرنا في برج شريف.",a2h:"تحديد المستوى",a2:"نقيس مستوى ابنك في القرآن والأكاديمي لنضعه في المكان المناسب.",a3h:"اختيار البرنامج",a3:"اختر القسم ونوع الدوام أو السكن المناسب لأسرتك.",a4h:"التسجيل والبدء",a4:"أكمل النماذج واستلم رقم القبول وابدأ.",adWa:"استفسر عبر واتساب",adCall:"اتصل: 0740 704 676",
+lEye:"الإدارة",lTitle:"القائمون على المناهل",r1:"مجلس الإدارة",r2:"المدير التنفيذي · عضو مجلس الإدارة",r3:"عضو مجلس الإدارة",r4:"مدير المركز",
+ctEye:"زورونا",ctTitle:"يسعدنا استقبالكم",ctText:"تفضّلوا بزيارة المركز والتعرف على معلمينا والسؤال عن برامجنا.",ctAddr:"العنوان",addr:"برج شريف، طريق موييني، نيروبي",ctPhone:"الهاتف",ctDir:"احصل على الاتجاهات",ctHours:"ساعات الدوام",hours:"يوميًا · ٦:٣٠ صباحًا – ٧:٠٠ مساءً",openMap:"افتح في خرائط Google",fAddr:"برج شريف، طريق موييني، نيروبي"};
+const EN={};document.querySelectorAll("[data-t]").forEach(e=>EN[e.dataset.t]=e.hasAttribute("data-html")?e.innerHTML:e.textContent);
+function setLang(l){const ar=l==="ar";document.documentElement.lang=ar?"ar":"en";document.documentElement.dir=ar?"rtl":"ltr";
+ document.querySelectorAll("[data-t]").forEach(e=>{const v=(ar?AR:EN)[e.dataset.t];if(v==null)return;if(e.hasAttribute("data-html"))e.innerHTML=v;else e.textContent=v});
+ document.getElementById("lang").textContent=ar?"English":"العربية";document.title=ar?"مركز المناهل التعليمي · نيروبي":"Manahil Education Centre · Nairobi — Quran, CBC & IGCSE";
+ try{localStorage.setItem("mnh-site-lang",l)}catch(e){}}
+document.getElementById("lang").onclick=()=>setLang(document.documentElement.dir==="rtl"?"en":"ar");
+let saved=null;try{saved=localStorage.getItem("mnh-site-lang")}catch(e){}
+if(saved==="ar"||(!saved&&/^ar/.test(navigator.language||"")))setLang("ar");
+document.getElementById("menu").onclick=()=>document.getElementById("links").classList.toggle("open");
+document.querySelectorAll("#links a").forEach(a=>a.onclick=()=>document.getElementById("links").classList.remove("open"));
+const hdr=document.getElementById("hdr"),onS=()=>hdr.classList.toggle("solid",scrollY>40);addEventListener("scroll",onS,{passive:true});onS();
+document.getElementById("yr").textContent=new Date().getFullYear();
+const io="IntersectionObserver" in window?new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add("on");io.unobserve(x.target)}}),{threshold:.12}):null;
+document.querySelectorAll(".reveal").forEach(e=>io?io.observe(e):e.classList.add("on"));
+</script>
+</body>
+</html>
