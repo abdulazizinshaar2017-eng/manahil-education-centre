@@ -187,6 +187,40 @@ footer{background:var(--mar3);color:rgba(255,255,255,.65);padding:40px 0;font-si
  .track{padding:26px}
  .scroll{display:none}
 }
+/* phones: tidy fit */
+.brand b{white-space:nowrap}
+@media(max-width:620px){
+ .wrap{width:calc(100% - 32px)}
+ .nav{height:68px;gap:10px}
+ .brand{gap:8px;min-width:0}
+ .brand img.c{width:44px;height:44px}
+ .brand img.cal{height:24px}
+ .brand b{font-size:7.5px;letter-spacing:.12em}
+ .lang{padding:5px 10px;font-size:14px}
+ .menu{width:40px;height:40px}
+ .links{top:68px}
+ .hero{min-height:auto}
+ .hero .wrap{padding:92px 0 56px;gap:18px}
+ .seal{width:min(210px,58vw)}
+ .hcal{width:min(330px,88%);margin-bottom:14px}
+ .hero h1{font-size:clamp(32px,9vw,40px)}
+ .hero p{font-size:16.5px}
+ .cta{flex-direction:column;align-items:stretch;max-width:320px;margin-inline:auto}
+ .cta .btn{justify-content:center}
+ .contact .cta,.adm .cta{max-width:none}
+ .sec h2{font-size:clamp(28px,8vw,36px)}
+ .lead{font-size:17px}
+ .pcard,.track,.fl,.cbox,.halaqat{padding:20px}
+ .levels li{padding:7px 12px;font-size:15px}
+ .hq b{font-size:15.5px}.hq span{font-size:16px}
+ .person{padding:16px 10px}.person b{font-size:15px}
+ .crow a,.crow b{font-size:16.5px}
+ .map,.map iframe{min-height:280px}
+ .fgrid{flex-direction:column;text-align:center;justify-content:center}
+ .verse .a{font-size:24px}
+ .wa{width:54px;height:54px;inset-inline-end:14px;bottom:14px}
+}
+@media(max-width:380px){.brand b{display:none}.brand img.cal{height:26px}}
 </style>
 </head>
 <body>
@@ -304,7 +338,7 @@ footer{background:var(--mar3);color:rgba(255,255,255,.65);padding:40px 0;font-si
   <div class="fl reveal"><h3 data-t="a3h">Choose a programme</h3><p data-t="a3">Pick the section and day or boarding option that suits your family.</p></div>
   <div class="fl reveal"><h3 data-t="a4h">Register & begin</h3><p data-t="a4">Complete the forms, receive the admission number and start.</p></div>
  </div>
- <div class="cta reveal" style="margin-top:30px"><a class="btn mar" href="https://wa.me/254740704676?text=Assalamu%20alaikum%2C%20I%20would%20like%20to%20enquire%20about%20admission%20at%20Manahil%20Education%20Centre." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1112 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 01-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 00-.7.3 3 3 0 00-.9 2.2 5.2 5.2 0 001.1 2.7 11.8 11.8 0 004.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 001.8-1.3 2.2 2.2 0 00.2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg><span data-t="adWa">Enquire on WhatsApp</span></a><a class="btn line" href="tel:+254740704676"><span data-t="adCall">Call 0740 704 676</span></a></div>
+ <div class="cta reveal" style="margin-top:30px"><a class="btn mar" href="https://wa.me/254740704676?text=Assalamu%20alaikum%2C%20I%20would%20like%20to%20enquire%20about%20admission%20at%20Manahil%20Education%20Centre." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1112 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 01-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 00-.7.3 3 3 0 00-.9 2.2 5.2 5.2 0 001.1 2.7 11.8 11.8 0 004.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 001.8-1.3 2.2 2.2 0 00.2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg><span data-t="adWa">Enquire on WhatsApp</span></a><a class="btn line" href="tel:+254740704676"><span data-t="adCall">Call</span>&nbsp;<span dir="ltr">0740 704 676</span></a></div>
 </div></section>
 
 <section class="sec" id="leadership"><div class="wrap">
@@ -350,7 +384,7 @@ acEye:"الأكاديمي",acTitle:"منهجان معتمدان",acText:"يُع�
 qEye:"قسم القرآن الكريم",qTitle:"طريق واضح لختم القرآن الكريم",qText:"لكل طالب منهج خاص على مصحف المدينة — تنازليًا من البقرة أو تصاعديًا من الناس — بإشراف مشرف الحلقات.",
 q1h:"الدرس الجديد",q1:"مقدار يومي محدد يُسمَّع على المعلم ويُسجَّل.",q2h:"الربط",q2:"يُربط ما حُفظ من الجزء حتى الدرس الجديد كل يوم.",q3h:"المراجعة",q3:"تُراجع الأجزاء المحفوظة في دورة منتظمة حتى لا يُنسى شيء.",q4h:"اختبار الجزء",q4:"لا يبدأ الطالب جزءًا جديدًا حتى ينجح في اختبار الجزء السابق.",q5h:"تقارير أولياء الأمور",q5:"تصل تقارير التقدم الأسبوعية والشهرية إلى أولياء الأمور مباشرة عبر واتساب.",hqT:"حلقاتنا",hqN:"حلقات البنين والبنات منفصلة.",
 bEye:"السكن والحياة الطلابية",bTitle:"تعلّم يستمر بعد انتهاء الدوام",bText:"يقيم طلاب السكن في مهاجع خاضعة للإشراف بإدارة مشرف السكن، ضمن برنامج يومي قائم على الصلاة والقرآن والمذاكرة.",m1:"دوام عادي",m2:"دوام نهاري ممتد",m3:"سكن أسبوعي",m4:"سكن كامل",m5:"دوام جزئي",f1h:"ثلاث وجبات يوميًا",f1:"الفطور والغداء والعشاء تُعدّ في المركز.",f2h:"المواصلات",f2:"خطوط تخدم بارك لاندز وبنغاني والهداية وكاليفورنيا ومنطقة جوجا.",
-adEye:"التسجيل",adTitle:"الالتحاق بالمناهل سهل",adText:"التسجيل مفتوح لجميع الأقسام. تُدفع الرسوم شهريًا عبر إم-بيسا أو نقدًا — اتصل بنا أو راسلنا لمعرفة الرسوم الحالية.",a1h:"تواصل معنا",a1:"اتصل أو راسلنا عبر واتساب، أو زرنا في برج شريف.",a2h:"تحديد المستوى",a2:"نقيس مستوى ابنك في القرآن والأكاديمي لنضعه في المكان المناسب.",a3h:"اختيار البرنامج",a3:"اختر القسم ونوع الدوام أو السكن المناسب لأسرتك.",a4h:"التسجيل والبدء",a4:"أكمل النماذج واستلم رقم القبول وابدأ.",adWa:"استفسر عبر واتساب",adCall:"اتصل: 0740 704 676",
+adEye:"التسجيل",adTitle:"الالتحاق بالمناهل سهل",adText:"التسجيل مفتوح لجميع الأقسام. تُدفع الرسوم شهريًا عبر إم-بيسا أو نقدًا — اتصل بنا أو راسلنا لمعرفة الرسوم الحالية.",a1h:"تواصل معنا",a1:"اتصل أو راسلنا عبر واتساب، أو زرنا في برج شريف.",a2h:"تحديد المستوى",a2:"نقيس مستوى ابنك في القرآن والأكاديمي لنضعه في المكان المناسب.",a3h:"اختيار البرنامج",a3:"اختر القسم ونوع الدوام أو السكن المناسب لأسرتك.",a4h:"التسجيل والبدء",a4:"أكمل النماذج واستلم رقم القبول وابدأ.",adWa:"استفسر عبر واتساب",adCall:"اتصل:",
 lEye:"الإدارة",lTitle:"القائمون على المناهل",r1:"مجلس الإدارة",r2:"المدير التنفيذي · عضو مجلس الإدارة",r3:"عضو مجلس الإدارة",r4:"مدير المركز",
 ctEye:"زورونا",ctTitle:"يسعدنا استقبالكم",ctText:"تفضّلوا بزيارة المركز والتعرف على معلمينا والسؤال عن برامجنا.",ctAddr:"العنوان",addr:"برج شريف، طريق موييني، نيروبي",ctPhone:"الهاتف",ctDir:"احصل على الاتجاهات",ctHours:"ساعات الدوام",hours:"يوميًا · ٦:٣٠ صباحًا – ٧:٠٠ مساءً",openMap:"افتح في خرائط Google",fAddr:"برج شريف، طريق موييني، نيروبي"};
 const EN={};document.querySelectorAll("[data-t]").forEach(e=>EN[e.dataset.t]=e.hasAttribute("data-html")?e.innerHTML:e.textContent);
